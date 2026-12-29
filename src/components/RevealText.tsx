@@ -20,11 +20,11 @@ export default function RevealText({ text, by = 'word', delay = 0, lines = false
       viewport={{ once: true, amount: 0.2 }}
       className="inline"
     >
-      <span className="sr-only">{text}</span>
+      <span className="sr-only select-none">{text}</span>
       <span aria-hidden="true">
         {text.split(' ').map((word, w) => (
           <span key={w}>
-            <span className={`-mb-[0.18em] overflow-hidden pb-[0.18em] align-bottom whitespace-nowrap ${lines ? 'flex' : 'inline-flex'}`}>
+            <span className={`-mb-[0.18em] overflow-hidden pb-[0.18em] align-bottom whitespace-nowrap ${lines ? 'block' : 'inline-block'}`}>
               {(by === 'letter' ? [...word] : [word]).map((part, i) => (
                 <motion.span
                   key={i}

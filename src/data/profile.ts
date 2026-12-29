@@ -16,7 +16,7 @@ export const links = {
 const repo = (name: string) => `${links.github}/${name}`
 
 export const intro =
-  'I analyze data and design how AI agents talk to people. Computer science at Webster University in Tashkent, now training as a data analyst at TBC Uzbekistan.'
+  'I analyze data and design how AI agents talk to people. My background is in computer science at Webster University in Tashkent, and I’m now training as a data analyst at TBC Uzbekistan.'
 
 export const places = ['TBC Uzbekistan', 'Skipio', 'Digital Transport Center', 'School 21', 'Webster University']
 
