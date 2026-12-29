@@ -154,7 +154,10 @@ function Experience() {
           <ul className="mt-6 grid gap-4">
             {education.map((e) => (
               <li key={e.title} className="rounded-2xl bg-panel p-6">
-                <h4 className="font-display text-lg font-bold">{e.title}</h4>
+                <div className="flex items-baseline justify-between gap-4">
+                  <h4 className="font-display text-lg font-bold">{e.title}</h4>
+                  {e.gpa && <p className="shrink-0 text-soft">GPA {e.gpa}</p>}
+                </div>
                 <p className="text-soft">{e.text}</p>
                 <p className="mt-1 text-[15px] text-glow">{e.when}</p>
               </li>

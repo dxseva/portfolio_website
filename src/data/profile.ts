@@ -81,8 +81,8 @@ export const experience = [
   },
 ]
 
-export const education = [
-  { title: 'Webster University', text: 'B.S. in Computer Science, GPA 3.49', when: 'Sep 2023 – Dec 2026' },
+export const education: { title: string; text: string; when: string; gpa?: string }[] = [
+  { title: 'Webster University', text: 'B.S. in Computer Science', when: 'Sep 2023 – Dec 2026', gpa: '3.49' },
   { title: 'School 21', text: 'Data Science Program', when: 'Mar 2025 – Oct 2026' },
 ]
 
