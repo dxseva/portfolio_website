@@ -165,7 +165,7 @@ export const projects: { name: string; text: string; tags: string[]; art?: Art; 
 
 // Public repositories by main language, counted on 29 Dec 2026.
 export const github = {
-  total: 17,
+  total: 18,
   languages: [
     ['Jupyter Notebook', 6],
     ['Python', 6],
